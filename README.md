@@ -6,11 +6,13 @@
 
 **Twenty Questions is a private vault for AI agents that answers yes or no, keeps count of what those answers have given away, and stops before they add up to the number itself.**
 
+[![Demo video](https://img.shields.io/badge/demo-video-b3261e?logo=youtube&logoColor=white)](https://youtu.be/J0Bv_X-gA04)
 [![Terminal 3 ADK](https://img.shields.io/badge/Terminal%203-ADK-1f5a45)](https://docs.terminal3.io/developers/adk/overview/what-is-adk)
 [![Rust](https://img.shields.io/badge/Rust-WASM%20component-b7410e?logo=rust&logoColor=white)](contract/src/ledger.rs)
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs)](https://nextjs.org)
 [![License](https://img.shields.io/badge/license-Apache--2.0-c08a2d)](LICENSE)
 
+- **[Demo video](https://youtu.be/J0Bv_X-gA04)** (1 min 21 s)
 - **[The ledger](contract/src/ledger.rs)**: the Rust that runs inside the enclave
 - **[The recorded attack](web/public/run.json)**: 24 real calls to the Terminal 3 testnet
 - Built during the **[Terminal 3 Build+Scale Agent Micro Grant](https://dorahacks.io/hackathon/t3-build-scale-grant/detail)** (DoraHacks, 2026)
