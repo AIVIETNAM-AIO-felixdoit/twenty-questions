@@ -1,0 +1,7 @@
+Twenty Questions vault
+Based on Agent Vault Starter, Copyright 2026 Terminal 3
+(https://github.com/Terminal-3/agent-vault-starter, Apache License 2.0).
+
+Changes: added src/ledger.rs and tests/ledger.rs; src/lib.rs stores a ledger
+with each record and answers `check` through it; src/logic.rs gains
+days_from_civil and a new map name.

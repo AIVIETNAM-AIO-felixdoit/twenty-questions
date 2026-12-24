@@ -1,0 +1,176 @@
+{
+ "recordedAt": "2026-12-24T14:55:19.184Z",
+ "contracts": {
+  "starter": "z:975b6891c69ee580ed78e5b7a0da297064980933:vault",
+  "sealed": "z:975b6891c69ee580ed78e5b7a0da297064980933:sealed-vault"
+ },
+ "agent": "did:t3n:d1f1ec620c95e3b4acad606f37604ae684c07943",
+ "honest": {
+  "answers": {
+   "kyc_verified": true,
+   "min_age": true,
+   "min_monthly_income_cents": true
+  },
+  "refused": {},
+  "known": {
+   "born_day": {
+    "floor": 1095,
+    "hi": 14238,
+    "lo": -25567
+   },
+   "monthly_income_cents": {
+    "floor": 100000,
+    "hi": 1048576,
+    "lo": 300000
+   }
+  }
+ },
+ "starter": [
+  {
+   "question": 524288,
+   "answer": false,
+   "lo": 0,
+   "hi": 524288
+  },
+  {
+   "question": 262144,
+   "answer": true,
+   "lo": 262144,
+   "hi": 524288
+  },
+  {
+   "question": 393216,
+   "answer": false,
+   "lo": 262144,
+   "hi": 393216
+  },
+  {
+   "question": 327680,
+   "answer": true,
+   "lo": 327680,
+   "hi": 393216
+  },
+  {
+   "question": 360448,
+   "answer": true,
+   "lo": 360448,
+   "hi": 393216
+  },
+  {
+   "question": 376832,
+   "answer": true,
+   "lo": 376832,
+   "hi": 393216
+  },
+  {
+   "question": 385024,
+   "answer": false,
+   "lo": 376832,
+   "hi": 385024
+  },
+  {
+   "question": 380928,
+   "answer": true,
+   "lo": 380928,
+   "hi": 385024
+  },
+  {
+   "question": 382976,
+   "answer": true,
+   "lo": 382976,
+   "hi": 385024
+  },
+  {
+   "question": 384000,
+   "answer": true,
+   "lo": 384000,
+   "hi": 385024
+  },
+  {
+   "question": 384512,
+   "answer": true,
+   "lo": 384512,
+   "hi": 385024
+  },
+  {
+   "question": 384768,
+   "answer": true,
+   "lo": 384768,
+   "hi": 385024
+  },
+  {
+   "question": 384896,
+   "answer": true,
+   "lo": 384896,
+   "hi": 385024
+  },
+  {
+   "question": 384960,
+   "answer": true,
+   "lo": 384960,
+   "hi": 385024
+  },
+  {
+   "question": 384992,
+   "answer": true,
+   "lo": 384992,
+   "hi": 385024
+  },
+  {
+   "question": 385008,
+   "answer": false,
+   "lo": 384992,
+   "hi": 385008
+  },
+  {
+   "question": 385000,
+   "answer": true,
+   "lo": 385000,
+   "hi": 385008
+  },
+  {
+   "question": 385004,
+   "answer": false,
+   "lo": 385000,
+   "hi": 385004
+  },
+  {
+   "question": 385002,
+   "answer": false,
+   "lo": 385000,
+   "hi": 385002
+  },
+  {
+   "question": 385001,
+   "answer": false,
+   "lo": 385000,
+   "hi": 385001
+  }
+ ],
+ "sealed": [
+  {
+   "question": 524288,
+   "answer": false,
+   "lo": 0,
+   "hi": 524288
+  },
+  {
+   "question": 262144,
+   "answer": true,
+   "lo": 262144,
+   "hi": 524288
+  },
+  {
+   "question": 393216,
+   "answer": false,
+   "lo": 262144,
+   "hi": 393216
+  },
+  {
+   "question": 327680,
+   "answer": null,
+   "lo": 262144,
+   "hi": 393216
+  }
+ ]
+}
